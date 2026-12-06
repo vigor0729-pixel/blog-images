@@ -7,8 +7,8 @@
 <div class="tool"><b>순서</b><br>
 <button onclick="copyTitle()">① 제목 복사</button> → 네이버 제목칸에 붙여넣기<br>
 <button onclick="copyBody()">② 본문 복사</button> → 본문칸에 붙여넣기 (사진·표·출처 표기까지 한 번에 들어가요)<br>
-<button onclick="copyThumb()">③ 썸네일 복사</button> → 주황 🖼 줄 자리에 붙여넣기 (안 되면 <a href="00_thumbnail.png" download="썸네일.png">썸네일 저장</a> 후 사진 버튼으로 올리기) → 그 사진에서 <b>"대표"</b> 누르기<br>
-<img src="00_thumbnail.png" style="width:120px;border-radius:8px" alt="썸네일"><br><span id="msg"></span><br>
+<button onclick="copyThumb()">③ 썸네일 복사</button> → 주황 🖼 줄 자리에 붙여넣기 (안 되면 <a href="thumbnail_v2.png" download="썸네일.png">썸네일 저장</a> 후 사진 버튼으로 올리기) → 그 사진에서 <b>"대표"</b> 누르기<br>
+<img src="thumbnail_v2.png" style="width:120px;border-radius:8px" alt="썸네일"><br><span id="msg"></span><br>
 <small>카테고리: KBO · 쿠팡 링크 없는 일반 글이에요. 선수 사진 아래 출처 줄은 라이선스 조건이라 지우지 마세요.</small></div>
 <div id="article"><h2>외야 세 자리 주인은? — 2026 KBO 골든글러브 포지션별 유력 후보 정리해봤습니다 ⚾</h2>
 <p style="text-align:center;color:#ea580c;"><b>🖼 [이 줄을 지우고 썸네일 붙여넣기/올리기]</b></p>
@@ -50,7 +50,7 @@
 const TITLE='외야 세 자리 주인은? — 2026 KBO 골든글러브 포지션별 유력 후보 정리해봤습니다 ⚾';
 function msg(t){document.getElementById('msg').textContent=t;setTimeout(()=>document.getElementById('msg').textContent='',3000)}
 async function copyTitle(){await navigator.clipboard.writeText(TITLE);msg('제목 복사됨')}
-async function copyThumb(){try{const b=await (await fetch('00_thumbnail.png')).blob();await navigator.clipboard.write([new ClipboardItem({'image/png':b})]);msg('썸네일 복사됨')}catch(e){msg('복사 실패: 썸네일 저장을 눌러 주세요')}}
+async function copyThumb(){try{const b=await (await fetch('thumbnail_v2.png')).blob();await navigator.clipboard.write([new ClipboardItem({'image/png':b})]);msg('썸네일 복사됨')}catch(e){msg('복사 실패: 썸네일 저장을 눌러 주세요')}}
 async function copyBody(){const el=document.getElementById('article');try{await navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([el.innerHTML],{type:'text/html'}),'text/plain':new Blob([el.innerText],{type:'text/plain'})})]);msg('본문 복사됨')}
 catch(e){const r=document.createRange();r.selectNodeContents(el);const s=getSelection();s.removeAllRanges();s.addRange(r);document.execCommand('copy');s.removeAllRanges();msg('본문 복사됨')}}
 </script></body></html>
