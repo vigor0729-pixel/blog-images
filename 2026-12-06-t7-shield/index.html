@@ -8,13 +8,13 @@
 <button onclick="copyTitle()">① 제목 복사</button> → 네이버 제목칸에 붙여넣기<br>
 <button onclick="copyBody()">② 본문 복사</button> → 본문칸에 붙여넣기<br>
 <button onclick="copyLink()">③ 쿠팡 링크 복사</button> → 본문의 파란 🔗 줄 2곳을 지우고 그 자리에 붙여넣기 (큰 링크 카드가 생겨요)<br>
-④ 맨 위 썸네일 사진을 클릭 → 사진 위에 뜨는 <b>"대표"</b> 버튼 누르기<br>
+<button onclick="copyThumb()">④ 썸네일 복사</button> → 주황 🖼 줄 자리에 붙여넣기 (안 되면 <a href="00_thumbnail.png" download="썸네일.png">썸네일 저장</a> 후 사진 버튼으로 올리기 · 폰은 아래 썸네일을 길게 눌러 저장) → 그 사진에서 <b>"대표"</b> 누르기<br><img src="00_thumbnail.png" style="width:120px;border-radius:8px" alt="썸네일"><br>
 <span id="msg"></span><br>
 <small>쿠팡 링크: <input id="cp" value="https://link.coupang.com/a/jfXUhfoX2O"> (다른 상품이면 바꿔 넣기)</small></div>
 <div id="article">
 <p style="color:#64748b;">※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
 <h2>물·먼지·3m 낙하까지 — 삼성 T7 Shield 휴대용 SSD 스펙 정리해봤습니다 💾</h2>
-<p style="text-align:center;"><img src="https://raw.githubusercontent.com/vigor0729-pixel/blog-images/main/2026-12-06-t7-shield/00_thumbnail.png" alt="썸네일" width="720"></p>
+<p style="text-align:center;color:#ea580c;"><b>🖼 [이 줄을 지우고 썸네일 붙여넣기/올리기]</b></p>
 <p>&nbsp;</p><h3>📋 이 글의 핵심 요약</h3>
 <p>삼성 T7 Shield는 USB 3.2 Gen 2(10Gbps) 기반 휴대용 SSD로, 최대 읽기 1,050MB/s·쓰기 1,000MB/s 속도를 냅니다. IP65 방진·방수, 최대 3m 낙하 견딤, AES 256비트 하드웨어 암호화를 갖췄고 무게는 98g입니다. 용량은 1TB·2TB·4TB 세 가지이며 보증 기간은 3년입니다.</p>
 <p>&nbsp;</p><h3>💾 휴대용 SSD, 언제 필요할까</h3>
@@ -44,6 +44,7 @@
 <script>
 const TITLE='물·먼지·3m 낙하까지 — 삼성 T7 Shield 휴대용 SSD 스펙 정리해봤습니다 💾';const LINK='https://link.coupang.com/a/jfXUhfoX2O';
 async function copyLink(){await navigator.clipboard.writeText(document.getElementById('cp').value.trim());msg('쿠팡 링크 복사됨')}
+async function copyThumb(){try{const b=await (await fetch('00_thumbnail.png')).blob();await navigator.clipboard.write([new ClipboardItem({'image/png':b})]);msg('썸네일 복사됨')}catch(e){msg('복사 실패: 썸네일 저장을 눌러 주세요')}}
 function msg(t){document.getElementById('msg').textContent=t;setTimeout(()=>document.getElementById('msg').textContent='',3000)}
 async function copyTitle(){await navigator.clipboard.writeText(TITLE);msg('제목 복사됨')}
 async function copyBody(){
