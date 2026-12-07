@@ -1,6 +1,74 @@
 [
- {"date":"2026-12-06","cat":"전자기기","folder":"2026-12-06-t7-shield","title":"물·먼지·3m 낙하까지 — 삼성 T7 Shield 휴대용 SSD 스펙 정리해봤습니다 💾","product":"삼성 T7 Shield 1TB","link":"https://link.coupang.com/a/jfXUhfoX2O","thumb":"00_thumbnail.png"},
- {"date":"2026-12-06","cat":"육아","folder":"2026-12-06-upang-up920a","title":"젖병 삶기 이제 그만 — 유팡 시그니처2 플러스 UP920A 젖병소독기 스펙 정리해봤습니다 🍼","product":"유팡 UP920A 밀크화이트","link":"https://link.coupang.com/a/jf0yo95dJY","thumb":"00_thumbnail.png"},
- {"date":"2026-12-06","cat":"생활","folder":"2026-12-06-carepod-x50v","title":"통째로 씻는 스텐 가습기 — 케어팟 X50V 저온 가열식 가습기 스펙 정리해봤습니다 💧","product":"케어팟 X50V","link":"https://link.coupang.com/a/jf1AoNt217","thumb":"00_thumbnail.png"},
- {"date":"2026-12-06","cat":"KBO","folder":"2026-12-06-kbo-golden-glove","title":"외야 세 자리 주인은? — 2026 KBO 골든글러브 포지션별 유력 후보 정리해봤습니다 ⚾","product":"","link":"","thumb":"thumbnail_v2.png"}
+ {
+  "date": "2026-12-06",
+  "cat": "전자기기",
+  "folder": "2026-12-06-t7-shield",
+  "title": "물·먼지·3m 낙하까지 — 삼성 T7 Shield 휴대용 SSD 스펙 정리해봤습니다 💾",
+  "product": "삼성 T7 Shield 1TB",
+  "link": "https://link.coupang.com/a/jfXUhfoX2O",
+  "thumb": "00_thumbnail.png"
+ },
+ {
+  "date": "2026-12-06",
+  "cat": "육아",
+  "folder": "2026-12-06-upang-up920a",
+  "title": "젖병 삶기 이제 그만 — 유팡 시그니처2 플러스 UP920A 젖병소독기 스펙 정리해봤습니다 🍼",
+  "product": "유팡 UP920A 밀크화이트",
+  "link": "https://link.coupang.com/a/jf0yo95dJY",
+  "thumb": "00_thumbnail.png"
+ },
+ {
+  "date": "2026-12-06",
+  "cat": "생활",
+  "folder": "2026-12-06-carepod-x50v",
+  "title": "통째로 씻는 스텐 가습기 — 케어팟 X50V 저온 가열식 가습기 스펙 정리해봤습니다 💧",
+  "product": "케어팟 X50V",
+  "link": "https://link.coupang.com/a/jf1AoNt217",
+  "thumb": "00_thumbnail.png"
+ },
+ {
+  "date": "2026-12-06",
+  "cat": "KBO",
+  "folder": "2026-12-06-kbo-golden-glove",
+  "title": "외야 세 자리 주인은? — 2026 KBO 골든글러브 포지션별 유력 후보 정리해봤습니다 ⚾",
+  "product": "",
+  "link": "",
+  "thumb": "thumbnail_v2.png"
+ },
+ {
+  "date": "2026-12-07",
+  "cat": "전자기기",
+  "folder": "2026-12-07-logitech-mx-master-3s",
+  "title": "딸깍 소리 없는 업무용 마우스 — 로지텍 MX Master 3S 무선 마우스 스펙 정리해봤습니다 🖱",
+  "product": "로지텍 MX Master 3S (블랙)",
+  "link": "https://link.coupang.com/a/jhzlGsjLfE",
+  "thumb": "00_thumbnail.png"
+ },
+ {
+  "date": "2026-12-07",
+  "cat": "육아",
+  "folder": "2026-12-07-oku-ocp-tp130w",
+  "title": "새벽 수유, 물 온도 맞추기 끝 — 오쿠 OCP-TP130W 스마트 분유포트 스펙 정리해봤습니다 🍼",
+  "product": "오쿠 OCP-TP130W 분유포트",
+  "link": "https://link.coupang.com/a/jhzmss4ZNI",
+  "thumb": "00_thumbnail.png"
+ },
+ {
+  "date": "2026-12-07",
+  "cat": "생활",
+  "folder": "2026-12-07-minix-plender-pro",
+  "title": "음식물 쓰레기 부피 93% 감량 — 미닉스 더 플렌더 PRO 음식물처리기 스펙 정리해봤습니다 🌿",
+  "product": "미닉스 더 플렌더 PRO (그레이지)",
+  "link": "https://link.coupang.com/a/jhzmT9rrJA",
+  "thumb": "00_thumbnail.png"
+ },
+ {
+  "date": "2026-12-07",
+  "cat": "KBO",
+  "folder": "2026-12-07-kbo-awards-by-team",
+  "title": "KT 5개, NC·키움 0개 — 10개 구단별로 본 2026 KBO 시상식 수상 정리해봤습니다 ⚾",
+  "product": "",
+  "link": "",
+  "thumb": "00_thumbnail.png"
+ }
 ]
